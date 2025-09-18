@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="java.js"></script>
+
+</head>
+<body>
+  <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+  <div class="container-fluid">
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+      <img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2024/11/B.log_Logo__Option-2_Colors3.jpg?w=320&ssl=1" width="90 px" height="50px" class="habib2">
+    </div>
+
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+        
+        <li class="habib1"><a href="#">عروض كل يوم</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><b> فئات </b><b class="caret"></b></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Action</a></li>
+            <li><a href="#">Another action</a></li>
+            <li><a href="#">Something else here</a></li>
+            <li class="divider"></li>
+            <li><a href="#">Separated link</a></li>
+            <li class="divider"></li>
+            <li><a href="#">One more separated link</a></li>
+          </ul>
+        </li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false" aria-haspopup="true"><i class="fa fa-question-circle"></i>مساعده<span class="caret"></span></a>
+          <ul class="dropdown-menu">
+
+            <li><a href="#" target="_blank">Clerk's Manual</a></li>
+            <li><a href="#" target="_blank">Accounting Manual</a></li>
+            <li><a href="#" target="_blank">Records Retention Schedule</a></li>
+            <li><a href="#">Electronic Records Destruction Procedure</a></li>
+            <li role="separator" class="divider"></li>
+            <li><a href="#" target="_blank">Latest News</a></li>
+            <li><a href="#" target="_blank">About</a></li>
+          </ul>
+        </li>
+        <li><a href="#"><i class="fa fa-th"></i>تسجيل الدخول</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+            <i class="fa fa-user"></i><span id="profileUserName">مشترياتي</span><span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu" role="menu">
+            <li><a class="SendEmail"><i class="fa fa-commenting-o" aria-hidden="true"></i>Feedback</a></li>
+            <li><a href="#"><i class="fa fa-user"></i>Profile</a></li>
+            <li><a href="#"><i class="fa fa-sign-out"></i>Logout</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="navbar-form navbar-right" role="search">
+        <div class="input-group active">
+          <span class="input-group-btn">
+              <button type="submit" class="btn btn-primary" id='searchBtn'>
+							  <span class="glyphicon glyphicon-map-marker">
+									<span class="sr-only">Search</span>
+          </span>
+          </button>
+          </span>
+          <input type="text" class="form-control" style="width: 250px;" placeholder="Trimble [112] Case Inquiry">
+          <span class="input-group-btn">
+              <button type="submit" class="btn btn-success" id='searchBtn'>
+							  <span class="glyphicon glyphicon-search">
+									<span class="sr-only">Search</span>
+          </span>
+          </button>
+          </span>
+        </div>
+      </form>
+    </div>
+    <!-- /.navbar-collapse -->
+  </div>
+  <!-- /.container-fluid -->
+</nav>
+<script>
+    const menuBtn = document.querySelector(".menu-icon span");
+    const searchBtn = document.querySelector(".search-icon");
+    const cancelBtn = document.querySelector(".cancel-icon");
+    const items = document.querySelector(".nav-items");
+    const form = document.querySelector("form");
+    menuBtn.onclick = ()=>{
+      items.classList.add("active");
+      menuBtn.classList.add("hide");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+    cancelBtn.onclick = ()=>{
+      items.classList.remove("active");
+      menuBtn.classList.remove("hide");
+      searchBtn.classList.remove("hide");
+      cancelBtn.classList.remove("show");
+      form.classList.remove("active");
+      cancelBtn.style.color = "#ff3d00";
+    }
+    searchBtn.onclick = ()=>{
+      form.classList.add("active");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+  </script>
+<table>
+<tr>
+<td><h1 class="class1">B.TECH Blog:</h1><h1> Your Ultimate Guide to Smarter Buying Decision </h1><br><h3> Get expert insights, product reviews, and buying tips to make confident decisions. Whether it’s the latest tech or everyday essentials, we’re here to guide you every step of the way.</h3></br></td>
+<td class="class2"><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2024/10/pexels-charlotte-may-5824883.jpg?resize=1536%2C1024&ssl=1"width="80%"></td>
+
+</tr>
+</table>
+<h1>Latest Posts</h1>
+<div>
+<table class="class2">
+<tr>
+<td ><button><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/07/cover_4_11zon.webp?fit=768%2C248&ssl=1"width=95%><br><a href="https://blog.btech.com/best-1-5-hp-air-conditioner/"><h3 class="class1">Best 1.5 HP Air Conditioners in Egypt (2025): Compare Prices and Brands</h3></a></br></button></td>
+<td><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/06/cover_4_11zon.webp?fit=768%2C45&ssl=1"width=95%><br><a href="https://blog.btech.com/best-energy-efficient-air-conditioner/"><h3 class="class1">Best Energy Efficient Air Conditioner</h3></a></br></button></td>
+
+<td><img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2025/05/cover_11zon.webp?fit=768%2C245&ssl=1"width=95%><br><a href="https://blog.btech.com/best-mobile-phone-under-10000/"><h3 class="class1">Top Budget Phones Around 10,000 EGP in Egypt – 2025 Guide</h3></a></br></button></td>
+</tr>
+</table>
+</div>
+
+
+
+</body>
+</html>

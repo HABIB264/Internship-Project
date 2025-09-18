@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="java.js"></script>
+
+</head>
+<body>
+<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+  <div class="container-fluid">
+    <!-- Brand and toggle get grouped for better mobile display -->
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+      <img src="https://i0.wp.com/blog.btech.com/wp-content/uploads/2024/11/B.log_Logo__Option-2_Colors3.jpg?w=320&ssl=1" width="90 px" height="50px" class="habib2">
+    </div>
+
+    <!-- Collect the nav links, forms, and other content for toggling -->
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+        
+        <li class="habib1"><a href="#">عروض كل يوم</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown"><b> فئات </b><b class="caret"></b></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Action</a></li>
+            <li><a href="#">Another action</a></li>
+            <li><a href="#">Something else here</a></li>
+            <li class="divider"></li>
+            <li><a href="#">Separated link</a></li>
+            <li class="divider"></li>
+            <li><a href="#">One more separated link</a></li>
+          </ul>
+        </li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false" aria-haspopup="true"><i class="fa fa-question-circle"></i>مساعده<span class="caret"></span></a>
+          <ul class="dropdown-menu">
+
+            <li><a href="#" target="_blank">Clerk's Manual</a></li>
+            <li><a href="#" target="_blank">Accounting Manual</a></li>
+            <li><a href="#" target="_blank">Records Retention Schedule</a></li>
+            <li><a href="#">Electronic Records Destruction Procedure</a></li>
+            <li role="separator" class="divider"></li>
+            <li><a href="#" target="_blank">Latest News</a></li>
+            <li><a href="#" target="_blank">About</a></li>
+          </ul>
+        </li>
+        <li><a href="#"><i class="fa fa-th"></i>تسجيل الدخول</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+            <i class="fa fa-user"></i><span id="profileUserName">مشترياتي</span><span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu" role="menu">
+            <li><a class="SendEmail"><i class="fa fa-commenting-o" aria-hidden="true"></i>Feedback</a></li>
+            <li><a href="#"><i class="fa fa-user"></i>Profile</a></li>
+            <li><a href="#"><i class="fa fa-sign-out"></i>Logout</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <form class="navbar-form navbar-right" role="search">
+        <div class="input-group active">
+          <span class="input-group-btn">
+              <button type="submit" class="btn btn-primary" id='searchBtn'>
+							  <span class="glyphicon glyphicon-map-marker">
+									<span class="sr-only">Search</span>
+          </span>
+          </button>
+          </span>
+          <input type="text" class="form-control" style="width: 250px;" placeholder="Trimble [112] Case Inquiry">
+          <span class="input-group-btn">
+              <button type="submit" class="btn btn-success" id='searchBtn'>
+							  <span class="glyphicon glyphicon-search">
+									<span class="sr-only">Search</span>
+          </span>
+          </button>
+          </span>
+        </div>
+      </form>
+    </div>
+    <!-- /.navbar-collapse -->
+  </div>
+  <!-- /.container-fluid -->
+</nav>
+<script>
+    const menuBtn = document.querySelector(".menu-icon span");
+    const searchBtn = document.querySelector(".search-icon");
+    const cancelBtn = document.querySelector(".cancel-icon");
+    const items = document.querySelector(".nav-items");
+    const form = document.querySelector("form");
+    menuBtn.onclick = ()=>{
+      items.classList.add("active");
+      menuBtn.classList.add("hide");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+    cancelBtn.onclick = ()=>{
+      items.classList.remove("active");
+      menuBtn.classList.remove("hide");
+      searchBtn.classList.remove("hide");
+      cancelBtn.classList.remove("show");
+      form.classList.remove("active");
+      cancelBtn.style.color = "#ff3d00";
+    }
+    searchBtn.onclick = ()=>{
+      form.classList.add("active");
+      searchBtn.classList.add("hide");
+      cancelBtn.classList.add("show");
+    }
+  </script>
+  
+<div class="container">
+ 
+  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+      <li data-target="#myCarousel" data-slide-to="1"></li>
+      <li data-target="#myCarousel" data-slide-to="2"></li>
+    </ol>
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner">
+      <div class="item active">
+        <img src="https://ads-fusion-prod.s3.eu-west-1.amazonaws.com/campaign-manager/51146e55-3ad3-457b-9042-9c18a7ceb181/web_adMedia_en_556d199b-d53d-4d72-bbbc-748cc2435d66" alt="Los Angeles" style="width:100%;">
+      </div>
+
+      <div class="item">
+        <img src="https://ads-fusion-prod.s3.eu-west-1.amazonaws.com/campaign-manager/7867ba6f-c409-4c09-82bd-0455126f59f5/web_adMedia_en_13b652da-6663-4907-8595-e0c312ea96b9" alt="Chicago" style="width:100%;">
+      </div>
+    
+      <div class="item">
+        <img src="https://ads-fusion-prod.s3.eu-west-1.amazonaws.com/campaign-manager/976315ab-4a40-4e36-a38a-466f65b65659/web_adMedia_en_5a043689-1e5a-40b1-8298-58dad8db92ac" alt="New york" style="width:100%;">
+      </div>
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+</div>
+
+
+<table>
+<tr>
+
+<td class="habib"><img src="https://btech.com/media/homecontent/category/cache/96x96/l/o/logo-round.webp"><br><a href="https://btech.com/en/shopbybrand/index?id=33b96c1e-597d-4acc-b68f-04d2feb4c9c8">متجر سامسونج </a></br></td>
+
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/b/e/beko_1_.webp"><br><a href="https://btech.com/en/shopbybrand/index?id=04fb1756-876e-4c23-afcc-0d91b020c218">متجر بيكو</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/h/a/haier1.webp"><br><a href="https://btech.com/en/shopbybrand/index?id=19b72e91-51e2-4362-a9bf-f7f91354fedb">متجر هايبر</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/1/0/100_x_100_-_6.webp"><br><a href="https://btech.com/en/daily-deals.html">عروض كل يوم</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/1/0/100_x_100_-_4.webp"><br><a href="https://btech.com/en/weekend-offers-2025.html">عروض من الاخر</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/1/0/100_x_100_-_3.webp"><br><a href="https://btech.com/en/tv-home-theater/screens.html">بتلفزيونات</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/1/0/100_x_100_-_8.webp"><br><a href="https://btech.com/en/major-domestic-appliances/air-conditioning.html">موبيلات</a></br></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/category/cache/100x100/1/0/100_x_100_-_1.webp"><br><a href="https://btech.com/en/major-domestic-appliances/air-conditioning.html">اجهزه منزليه كبيره</a></br></td>
+
+
+</tr>
+</table>
+<div class="container">
+  <h1 class="text">مزايا بي.تك</h1>
+  <div class="row">
+    <div class="col-md-12">
+      <div class="carousel slide multi-item-carousel" id="theCarousel">
+        <div class="carousel-inner">
+          <div class="item active">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/7/1/71axggnce9l._ac_sx679_.jpg" class="img-responsive"></a></div>
+          </div>
+         
+          <div class="item">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/f/c/fc94ec302f1dbda8d3b0010a202641af6771ec0e310c8e0c70b6245196ac744e.jpeg" class="img-responsive"></a></div>
+          </div>
+          <div class="item">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/t/a/tank_power_economic_pack.jpg" class="img-responsive"></a></div>
+          </div>
+          <div class="item">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/1/4/1410879957_1080938.jpg" class="img-responsive"></a></div>
+          </div>
+          <div class="item">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/g/a/galaxy_a15_black_3.jpg" class="img-responsive"></a></div>
+          </div>
+          <!-- add  more items here -->
+          <!-- Example item start:  -->
+          
+          <div class="item">
+            <div class="col-xs-4"><a href="#1"><img src="https://btech.com/media/catalog/product/1/b/1baslpclcelbr001l020.jpg" class="img-responsive"></a></div>
+          </div>
+          
+          <!--  Example item end -->
+        </div>
+        <a class="left carousel-control" href="#theCarousel" data-slide="prev"><i class="glyphicon glyphicon-chevron-left"></i></a>
+        <a class="right carousel-control" href="#theCarousel" data-slide="next"><i class="glyphicon glyphicon-chevron-right"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<h3 class="text1">أشهر الماركات</h3>
+<table>
+<tr>
+<td class="habib"><img src="https://btech.com/media/catalog/product/1/6/1609cab26b27081f83baa66df06291e1eb06929d57fe25835092333e94434c2b.jpeg"width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/3/9/39ffe0676d6222540d7be4198f0621d12ba6002a394b886a7e247fb355c7573f.jpeg"width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/9/9/996e7402bb88dc45163c1f0b668b7f655385bc4536ac4174dc70a14116280b59.jpeg"width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/1/s/1sfrfnst13270000l007_1.jpg"width="150px">
+<td><img src="https://btech.com/media/catalog/product/g/u/gu43du7179uxzg_006_front2_black_4.jpg"width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/f/r/fresh_air_cooler_60_liters_-_fa-m60wg_1_.jpg"width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/d/5/d5dec68e38aa36b34de63b9a510108520c83b9546d16d7c56c64058031f7f41c.jpeg" width="150px"></td>
+<td><img src="https://btech.com/media/catalog/product/g/u/gu43du7179uxzg_006_front2_black_2.jpg" width="150px"></td>
+</tr>
+</table>
+<h3 class="text1" >الأكثر مبيعا</h3>
+<table>
+<tr>
+<td class="habib"><img src="https://btech.com/media/homecontent/exclusive/5/_/5_en.webp"width="85%"></td>
+<td><img src="https://btech.com/media/homecontent/exclusive/1/1/11_en.webp"width="85%"></td>
+<td><img src="https://btech.com/media/homecontent/exclusive/3/_/3_en_1.webp"width="85%"></td>
+<td><img src="https://btech.com/media/homecontent/exclusive/1/0/10_en.webp"width="85%"></td>
+
+</tr>
+</table>
+<h4 class="text1">أشهر الماركات</h4>
+<table>
+<tr>
+<td class="habib"><img src="https://btech.com/media/homecontent/brand/cache/56x56/s/a/samsung.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/100x100/l/g/lge_electronics_logo_heritagered_grey_rgb-main.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/t/o/tornado.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/b/r/brands_logos_180x120__toshiba.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/w/h/white_whale.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/u/l/ultra.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/b/a/babyliss.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/o/p/oppo.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/h/u/huawei.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/b/a/babyliss.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/i/n/indesit.webp"></td>
+<td class="basmala2"><img src="https://btech.com/media/homecontent/brand/cache/56x56/b/r/braun.webp"></td>
+
+</tr>
+</table>
+<h4 class="text1">شهر الماركات</h4>
+<table>
+<tr>
+<td class="habib"><img src="https://btech.com/media/catalog/product/5/4/5435e9c580c7abd5853b8a88e28db6f6aa6fd979db3ed1b373c9218423b49850.jpeg"width="150px"></td>
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/4/4/44adae04b5a72138a6c6af22054db337d24ce7bfdebc5b1bf452b7c0c0877a2d.jpeg"width="150px"></td>
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/7/6/7685fd02f3ae28b54f01424731bd233db6d5f4d5eef724485d9a8e5665537ae1.jpeg"width="150px"></td>
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/7/9/798bffa07591bf0026ebcfb9bcf7619bc08110ef0c381f712e2ccd6473eb1fcc.jpeg"width="150px">
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/g/u/gu43du7179uxzg_006_front2_black_4.jpg"width="150px"></td>
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/d/5/d5dec68e38aa36b34de63b9a510108520c83b9546d16d7c56c64058031f7f41c.jpeg"width="150px"></td>
+<td class="basmala2"><img src="https://btech.com/media/catalog/product/d/5/d5dec68e38aa36b34de63b9a510108520c83b9546d16d7c56c64058031f7f41c.jpeg" width="150px"></td>
+
+</tr>
+</table>
+<h4 class="text1">خصومات حصرية من بي تك</h4>
+<table>
+<tr>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_wm.webp?imgeng=w_64/h_64"width="150px"></td>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_mda_copy_6.webp?imgeng=w_64/h_64"width="150px"></td>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_coffee_copy_4x-8.webp?imgeng=w_64/h_64"width="150px"></td>
+
+
+</tr>
+</table>
+<table>
+<tr>
+<td class="class"><a href="https://btech.com/en/major-domestic-appliances/washing-machines/wm.html"><b>غساله اطباق</b><br>Up to 20% off</br></a></td>
+<td class="class2"><a href="https://btech.com/en/laptop/laptops-1.html"><b>لابتوب</b><br>Up to 20% off</br></a></td>
+<td class="class2"><a href="https://btech.com/ar/small-domestic-appliances/blenders-mixers.html"><b>خلاط</b><br>Up to 30% off</br></a></td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_coffee_.webp?imgeng=w_64/h_64"width="150px"></td>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_mda_copy_2.webp?imgeng=w_64/h_64"width="150px"></td>
+<td class="class"><img src="https://btech.com/media/homecontent/savebig/1/0/100_x_100_mda_copy_3.webp?imgeng=w_64/h_64"width="150px"></td>
+
+
+</tr>
+</table>
+<table>
+<tr>
+<td class="class"><a href="https://btech.com/en/small-domestic-appliances/beverages.html"><b>مكنه القهوه</b><br>Up to 30% off</br></a></td>
+<td class="class2"><a href="https://btech.com/en/tv-home-theater/screens.html"><b>تلفزونات</b><br>Up to 40% off</br></a></td>
+<td class="class2"><a href="https://btech.com/en/moblies/mobile-phones-smartphones/smartphones.html"><b>موبيلات</b><br>Up to 20% off</br></a></td>
+
+</tr>
+</table>
+
+
+</body>
+
+</html>
